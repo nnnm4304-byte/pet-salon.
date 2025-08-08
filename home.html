@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صالون الحيوانات الأليفة</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            background: #fef7f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #ff914d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        label {
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        button {
+            background: #ff914d;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #e67e22;
+        }
+        .pet-image {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>🐶 صالون الحيوانات الأليفة 🐱</header>
+
+<div class="container">
+    <img src="https://i.ibb.co/4m2czNn/pets.jpg" alt="Pets" class="pet-image">
+
+    <form id="bookingForm">
+        <label>الاسم الكامل</label>
+        <input type="text" name="name" placeholder="اكتب اسمك" required>
+
+        <label>رقم الهاتف</label>
+        <input type="tel" name="phone" placeholder="07xxxxxxxx" required>
+
+        <label>اختر الخدمة</label>
+        <select name="service" required>
+            <option value="">-- اختر --</option>
+            <option>قص شعر الكلاب</option>
+            <option>قص شعر القطط</option>
+            <option>تنظيف الحيوانات</option>
+            <option>خدمات VIP</option>
+        </select>
+
+        <label>طريقة الدفع</label>
+        <select name="payment" required>
+            <option value="">-- اختر --</option>
+            <option>💳 ماستركارد</option>
+            <option>📱 زين كاش</option>
+        </select>
+
+        <button type="submit">حجز الآن</button>
+    </form>
+</div>
+
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert("✅ تم استلام طلبك! سنتواصل معك لتأكيد الحجز.");
+});
+</script>
+
+</body>
+</html>
